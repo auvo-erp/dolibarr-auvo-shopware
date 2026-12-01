@@ -1,6 +1,6 @@
 # AuVo Shopware
 
-[![Neueste Version](https://img.shields.io/github/v/release/Fips81/dolibarr-auvo-shopware?label=version&sort=semver)](https://github.com/Fips81/dolibarr-auvo-shopware/releases/latest)
+[![Neueste Version](https://img.shields.io/github/v/release/auvo-erp/dolibarr-auvo-shopware?label=version&sort=semver)](https://github.com/auvo-erp/dolibarr-auvo-shopware/releases/latest)
 
 **Dolibarr mit einem Shopware-6-Shop verbinden.** Das Modul überträgt Artikel
 aus Dolibarr in den Shop, holt Bestellungen als Aufträge nach Dolibarr und
@@ -22,7 +22,7 @@ führende System für Artikel, Preise und Lager.
 - **Schnell auch bei großen Katalogen:** Übertragung gebündelt über die
   Shopware Sync API, unveränderte Artikel werden übersprungen.
 
-Passt zu [AuVo E-Rechnung](https://github.com/Fips81/dolibarr-auvo-erechnung):
+Passt zu [AuVo E-Rechnung](https://github.com/auvo-erp/dolibarr-auvo-erechnung):
 Die Rechnung, die im Shop landet, ist dann eine ZUGFeRD-Rechnung.
 
 > AuVo Shopware ist ein unabhängiges Modul für Dolibarr und kein offizielles
@@ -40,7 +40,7 @@ Die Rechnung, die im Shop landet, ist dann eine ZUGFeRD-Rechnung.
 ## Installation
 
 1. `module_auvoshopware-X.Y.Z.zip` aus den
-   [Releases](https://github.com/Fips81/dolibarr-auvo-shopware/releases)
+   [Releases](https://github.com/auvo-erp/dolibarr-auvo-shopware/releases)
    herunterladen.
 2. Entpacken und den Ordner `auvoshopware/` nach `htdocs/custom/` kopieren
    (Besitzer: Webserver-Benutzer, z. B. `www-data`). Alternativ in Dolibarr
@@ -151,6 +151,6 @@ GPL v3 oder später, siehe [COPYING](COPYING).
 
 AuVo Shopware wird von auvo-design gepflegt und steht allen Dolibarr-Nutzern
 frei zur Verfügung. Fehler und Wünsche bitte als
-[GitHub-Issue](https://github.com/Fips81/dolibarr-auvo-shopware/issues)
+[GitHub-Issue](https://github.com/auvo-erp/dolibarr-auvo-shopware/issues)
 melden. Sicherheitslücken bitte nicht als Issue, sondern an
 r.vogel@auvo-design.de.
