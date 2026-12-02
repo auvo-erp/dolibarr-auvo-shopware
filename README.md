@@ -25,6 +25,17 @@ führende System für Artikel, Preise und Lager.
 Passt zu [AuVo E-Rechnung](https://github.com/auvo-erp/dolibarr-auvo-erechnung):
 Die Rechnung, die im Shop landet, ist dann eine ZUGFeRD-Rechnung.
 
+> [!WARNING]
+> **Beta-Version – keine Gewähr, keine Haftung.**
+> Dieses Modul kann Fehler enthalten. Es wird **ohne jede Gewährleistung** für die Korrektheit und
+> Vollständigkeit der übertragenen Daten bereitgestellt. Eine **Haftung für Schäden** aus der Nutzung –
+> insbesondere für falsche Preise, Bestände oder Artikel im Shop, fehlende oder doppelte Aufträge und daraus
+> folgende Umsatzausfälle – ist **ausgeschlossen, soweit gesetzlich zulässig**; es gelten die Gewährleistungs-
+> und Haftungsausschlüsse der GPL-3.0 (Abschnitte 15 und 16).
+>
+> Vor dem ersten Abgleich eine Datensicherung von Dolibarr und Shopware anlegen und mit wenigen Artikeln
+> testen.
+
 > AuVo Shopware ist ein unabhängiges Modul für Dolibarr und kein offizielles
 > Produkt der Dolibarr Foundation oder der shopware AG. Shopware und Dolibarr
 > sind Namen bzw. Marken ihrer jeweiligen Inhaber.
